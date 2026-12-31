@@ -22,6 +22,7 @@ A personal project where I built a **6-DOF robotic arm** controlled via **joysti
 ## 🖼️ Preview
 
 <div align="center">
+  <br>
   <img src="robotic_arm.png" width="700" />
   <br><br>
   <a href="https://youtu.be/g_gaGNtP-L8">
